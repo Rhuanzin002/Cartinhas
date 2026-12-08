@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma carta para Rany</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <main class="letter-container">
+
+        <button class="back-button" onclick="window.location.href='../index.html'">
+            ← VOLTAR
+        </button>
+
+        <article class="letter">
+
+            <span class="letter-label">UMA CORRESPONDÊNCIA ESPECIAL</span>
+
+            <h1>Baixinha (com todo respeito) Rany,</h1>
+
+            <div class="letter-content">
+Ranielly, Ranyelle, Ranielle, ainda não sei como se escreve seu nome, mas sabes que estou falando contigo. você é uma pesoa muito legal,alegre e sorridente, dá umas patadas em nois de vez em quando aí, né, mas é a vida. continue sendo essa pessoa abençoada que tem sido, que possam Ver Deus na sua vida, um maravilhoso fim de ano a você e sua família. e... claro, maneire nas patadas kkkkk
+            </div>
+
+            <div class="signature">
+                Com carinho,<br>
+                Cavalo 🐴.
+            </div>
+
+        </article>
+
+        <div class="letter-footer">DEZEMBRO • 2026</div>
+
+    </main>
+
+   <script>
+    const autorizada = sessionStorage.getItem("carta_autorizada");
+
+    if (autorizada !== "rany") {
+        window.location.replace("../index.html");
+    }
+    </script>
+
+</body>
+</html>

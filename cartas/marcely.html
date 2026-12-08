@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma carta para Marcely</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <main class="letter-container">
+
+        <button class="back-button" onclick="window.location.href='../index.html'">
+            ← VOLTAR
+        </button>
+
+        <article class="letter">
+
+            <span class="letter-label">UMA CORRESPONDÊNCIA ESPECIAL</span>
+
+            <h1>legalíssima Marcely,</h1>
+
+            <div class="letter-content">
+Esse foi um grande ano, não? enfim, só viemos a nos conhecer melhor nesses últimos meses, e só tenho a agradecer a Deus por isso. você é uma pessoa alegre, que alegra o ambiente por onde passa, alegra quem fala, e traz alegria em tudo o que faz. embora existam algumas "pequenas" crises de risos por sí, é mais evidência ainda da sua alegria contagiante. Deus te Abençoe, que você possa continuar espalhando sorrisos por onde passa.
+            </div>
+
+            <div class="signature">
+                Com carinho,<br>
+                Cavalo 🐴.
+            </div>
+
+        </article>
+
+        <div class="letter-footer">DEZEMBRO • 2026</div>
+
+    </main>
+
+    <script>
+    const autorizada = sessionStorage.getItem("carta_autorizada");
+
+    if (autorizada !== "marcely") {
+        window.location.replace("../index.html");
+    }
+    </script>
+
+</body>
+</html>

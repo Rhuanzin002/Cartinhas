@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma carta para PJ</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <main class="letter-container">
+
+        <button class="back-button" onclick="window.location.href='../index.html'">
+            ← VOLTAR
+        </button>
+
+        <article class="letter">
+
+            <span class="letter-label">UMA CORRESPONDÊNCIA ESPECIAL</span>
+
+            <h1> PJ,</h1>
+
+            <div class="letter-content">
+Você é um grande amigo pra mim. Faz merda? Faz. Fala merda? Fala. Mas não deixa de ser meu amigo, Grande PJ. Já te julguei por ficar se abraçando com o Bob de vez em quando, mas não é porque você fica se agarrando com homem (lá ele) que vai deixar de ser meu amigo. Brincadeiras à parte kkkkk.
+Deus abençoe seu caminho e sua vida, que você passe no IFAL e faça o tão sonhado curso de mecânica pra ajeitar meu futuro Mustang... quando eu tiver um. Continue sendo esse cara incrível, idiota, legal e autista que sempre foi, sempre alegrando todos com quem interage.
+            </div>
+
+            <div class="signature">
+                Com carinho... lá ele. sem carinho<br>
+                Cavalo 🐴.
+            </div>
+
+        </article>
+
+        <div class="letter-footer">DEZEMBRO • 2026</div>
+
+    </main>
+
+    <script>
+    const autorizada = sessionStorage.getItem("carta_autorizada");
+
+    if (autorizada !== "pj") {
+        window.location.replace("../index.html");
+    }
+    </script>
+
+</body>
+</html>

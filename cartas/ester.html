@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma carta para Ester</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <main class="letter-container">
+
+        <button class="back-button" onclick="window.location.href='../index.html'">
+            ← VOLTAR
+        </button>
+
+        <article class="letter">
+
+            <span class="letter-label">UMA CORRESPONDÊNCIA ESPECIAL</span>
+
+            <h1>Queridíssima Ester,</h1>
+
+            <div class="letter-content">
+Bom, não sou muito bom com palavras, mas escreverei o que eu sentir que devo. Antes de tudo, quero que saiba que você é uma pessoa simplesmente Incrível, tenho muito orgulho de você. És uma pessoa que me inspira a lutar, persistir e a nunca desisitir. Um verdadeiro exemplo de vida e, acima de tudo, um grande Exemplo de como Cristo se mostra por meio de pessoas. Mais especificamente, o Brilho do Espírito Santo é notável em você. Quero te agradecer por ser essa pessoa incrível, e agradecer a Deus por ter te posto na minha vida. Que Deus venha a te abençoar, espero que você passe no Sesi, Que Deus nos abençoe, como sempre digo. Ah, claro, espero também que esse nosso relacionamento venha a dar certo, e que, acima de tudo, nossas vidas venham sempre engrandecer a Deus, Juntos! Cuide bem do cavalo. eu Te amo, Zoiuda. E tome esta flor para si 🌹
+            </div>
+
+            <div class="signature">
+                Com carinho,<br>
+                Cavalo 🐴.
+            </div>
+
+        </article>
+
+        <div class="letter-footer">
+            DEZEMBRO • 2026
+        </div>
+
+    </main>
+
+    <script>
+    const autorizada = sessionStorage.getItem("carta_autorizada");
+
+    if (autorizada !== "ester") {
+        window.location.replace("../index.html");
+    }
+    </script>
+
+</body>
+</html>
