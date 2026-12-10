@@ -1,9 +1,9 @@
 
 const senhas = {
     ester: "cavalolindaobombado",
-    pj: "senha_pj",
-    marcely: "senha_marcely",
-    rany: "senha_rany"
+    pj: "senhaboladonacavalesca",
+    marcely: "risadasaleatorias",
+    rany: "baixinhoseperigosos",
 };
 
 function acessarCarta(pessoa) {

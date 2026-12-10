@@ -1,49 +1,384 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Uma carta para Ester</title>
-    <link rel="stylesheet" href="../style.css">
+
+    <title>Uma cartinha para Ester ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --pink-bg: #fff0f5;
+            --pink-light: #ffe1ec;
+            --pink-medium: #f5b6cc;
+            --pink-strong: #d879a0;
+            --pink-dark: #a84d75;
+            --text: #684b59;
+            --paper: #fffafd;
+            --border: #f2cbd9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at 10% 15%, #ffe0eb 0, transparent 25%),
+                radial-gradient(circle at 90% 80%, #ffdce9 0, transparent 25%),
+                var(--pink-bg);
+
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* DECORAÇÕES */
+
+        .decoration {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            color: var(--pink-strong);
+            opacity: 0.5;
+            animation: float 5s ease-in-out infinite;
+        }
+
+        .flower {
+            font-size: 28px;
+        }
+
+        .heart {
+            font-size: 20px;
+        }
+
+        .d1 { top: 8%; left: 7%; }
+        .d2 { top: 20%; right: 9%; animation-delay: 1s; }
+        .d3 { bottom: 15%; left: 10%; animation-delay: 2s; }
+        .d4 { bottom: 10%; right: 8%; animation-delay: 0.5s; }
+        .d5 { top: 48%; right: 4%; animation-delay: 1.5s; }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(-5deg);
+            }
+
+            50% {
+                transform: translateY(-12px) rotate(8deg);
+            }
+        }
+
+        /* CONTEÚDO */
+
+        .page {
+            position: relative;
+            z-index: 1;
+            width: 90%;
+            max-width: 760px;
+            margin: auto;
+            padding: 45px 0 60px;
+            animation: appear 1s ease;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .back {
+            background: #ffffffaa;
+            border: 1px solid var(--border);
+            color: var(--pink-dark);
+            padding: 11px 18px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 12px;
+            transition: 0.3s;
+            margin-bottom: 35px;
+        }
+
+        .back:hover {
+            background: var(--pink-strong);
+            color: white;
+            transform: translateX(-4px);
+        }
+
+        .top-decoration {
+            text-align: center;
+            font-size: 25px;
+            letter-spacing: 8px;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 9px;
+            color: var(--pink-strong);
+            margin-bottom: 30px;
+        }
+
+        /* CARTA */
+
+        .letter {
+            position: relative;
+            background: var(--paper);
+            border: 2px solid var(--border);
+            border-radius: 8px 8px 18px 18px;
+            padding: clamp(28px, 7vw, 65px);
+            box-shadow:
+                0 15px 40px #d879a01a,
+                0 4px 12px #d879a015;
+        }
+
+        .letter::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 35px;
+            right: 35px;
+            height: 5px;
+            background: linear-gradient(
+                90deg,
+                #f8c4d7,
+                #e89ab9,
+                #f8c4d7
+            );
+            border-radius: 0 0 10px 10px;
+        }
+
+        .stamp {
+            position: absolute;
+            top: 22px;
+            right: 22px;
+            width: 53px;
+            height: 53px;
+            border: 2px dashed var(--pink-medium);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: var(--pink-strong);
+            font-size: 23px;
+            transform: rotate(12deg);
+        }
+
+        .letter-label {
+            font-size: 9px;
+            letter-spacing: 3px;
+            color: var(--pink-strong);
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(40px, 8vw, 60px);
+            font-weight: 400;
+            color: var(--pink-dark);
+            margin: 28px 0 12px;
+        }
+
+        .little-line {
+            width: 65px;
+            height: 2px;
+            background: var(--pink-medium);
+            margin-bottom: 35px;
+        }
+
+        .letter-content {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            line-height: 2.1;
+            color: #765c68;
+            white-space: pre-line;
+        }
+
+        .letter-content p {
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            color: var(--pink-dark);
+            font-weight: 600;
+        }
+
+        /* ASSINATURA */
+
+        .signature-area {
+            margin-top: 45px;
+            text-align: right;
+        }
+
+        .signature {
+            font-family: 'Caveat', cursive;
+            font-size: 35px;
+            color: var(--pink-dark);
+            line-height: 1.2;
+        }
+
+        .signature-sub {
+            font-size: 11px;
+            color: var(--pink-strong);
+            margin-top: 7px;
+        }
+
+        .bottom-heart {
+            text-align: center;
+            margin-top: 45px;
+            color: var(--pink-medium);
+            font-size: 22px;
+            letter-spacing: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 9px;
+            letter-spacing: 3px;
+            color: #c78ba3;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 500px) {
+            .page {
+                padding-top: 25px;
+            }
+
+            .letter {
+                padding: 30px 23px;
+            }
+
+            .stamp {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+                top: 15px;
+                right: 15px;
+            }
+
+            .letter-content {
+                font-size: 14px;
+            }
+
+            .decoration {
+                opacity: 0.3;
+            }
+        }
+
+    </style>
 </head>
+
 <body>
 
-    <main class="letter-container">
+    <!-- DECORAÇÕES FLUTUANTES -->
 
-        <button class="back-button" onclick="window.location.href='../index.html'">
-            ← VOLTAR
-        </button>
+    <span class="decoration flower d1">🌸</span>
+    <span class="decoration heart d2">♡</span>
+    <span class="decoration flower d3">🌷</span>
+    <span class="decoration heart d4">♥</span>
+    <span class="decoration flower d5">✿</span>
+
+    <main class="page">
+
+        
+
+        <div class="top-decoration">
+            ♡ 🎀 ♡
+        </div>
+
+        <div class="subtitle">
+            Uma pequena surpresa para alguém especial
+        </div>
 
         <article class="letter">
 
-            <span class="letter-label">UMA CORRESPONDÊNCIA ESPECIAL</span>
+            <div class="stamp">♡</div>
 
-            <h1>Queridíssima Ester,</h1>
+            <span class="letter-label">
+                Correspondência especial • 2026
+            </span>
+
+            <h1>Querida Ester,</h1>
+
+            <div class="little-line"></div>
 
             <div class="letter-content">
-Bom, não sou muito bom com palavras, mas escreverei o que eu sentir que devo. Antes de tudo, quero que saiba que você é uma pessoa simplesmente Incrível, tenho muito orgulho de você. És uma pessoa que me inspira a lutar, persistir e a nunca desisitir. Um verdadeiro exemplo de vida e, acima de tudo, um grande Exemplo de como Cristo se mostra por meio de pessoas. Mais especificamente, o Brilho do Espírito Santo é notável em você. Quero te agradecer por ser essa pessoa incrível, e agradecer a Deus por ter te posto na minha vida. Que Deus venha a te abençoar, espero que você passe no Sesi, Que Deus nos abençoe, como sempre digo. Ah, claro, espero também que esse nosso relacionamento venha a dar certo, e que, acima de tudo, nossas vidas venham sempre engrandecer a Deus, Juntos! Cuide bem do cavalo. eu Te amo, Zoiuda. E tome esta flor para si 🌹
+
+                <p>
+                   Bom, não sou muito bom com palavras, mas escreverei o que eu sentir que devo.
+                </p>
+
+                <p>
+                   Antes de tudo, quero que saiba que você é uma pessoa simplesmente Incrível, tenho muito orgulho de você. És uma pessoa que me inspira a lutar, persistir e a nunca desisitir. Um verdadeiro exemplo de vida e, acima de tudo, um grande Exemplo de como Cristo se mostra por meio de pessoas. Mais especificamente, o Brilho do Espírito Santo é notável em você.
+                </p>
+
+                <p>
+                    Quero te agradecer por ser essa pessoa incrível, e agradecer a Deus por ter te posto na minha vida.
+                Que Deus venha a te abençoar, espero que você passe no Sesi, Que Deus nos abençoe, como sempre digo.
+                Ah, claro, espero também que esse nosso relacionamento venha a dar certo, e que, acima de tudo, nossas vidas venham sempre engrandecer a Deus, Juntos!
+                </p>
+
+                <p>
+                 Cuide bem do cavalo.
+                eu Te amo, Zoiuda.
+                E tome esta flor para si 🌹
+                </p>
+
             </div>
 
-            <div class="signature">
-                Com carinho,<br>
-                Cavalo 🐴.
+            <div class="signature-area">
+
+                <div class="signature">
+                    Com carinho,
+                    <br>
+                    Rhuan ♡
+                </div>
+
+                <div class="signature-sub">
+                    Uma cartinha feita especialmente para você.
+                </div>
+
+            </div>
+
+            <div class="bottom-heart">
+                ♡ ✿ ♡
             </div>
 
         </article>
 
-        <div class="letter-footer">
-            DEZEMBRO • 2026
+        <div class="footer">
+            FEITO COM CARINHO • DEZEMBRO 2026
         </div>
 
     </main>
 
-    <script>
-    const autorizada = sessionStorage.getItem("carta_autorizada");
+    <!-- PROTEÇÃO DA PÁGINA -->
 
-    if (autorizada !== "ester") {
-        window.location.replace("../index.html");
-    }
+    <script>
+        const autorizada = sessionStorage.getItem("carta_autorizada");
+
+        if (autorizada !== "ester") {
+            window.location.replace("../index.html");
+        }
     </script>
 
 </body>
